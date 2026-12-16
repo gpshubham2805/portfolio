@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Shubham Shukla" }],
   creator: "Shubham Shukla",
-  metadataBase: new URL("https://shubhamshukla.dev"),
+  metadataBase: new URL("https://shubham-shukla.dev"),
   alternates: {
     canonical: "/",
   },
