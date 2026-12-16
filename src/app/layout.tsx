@@ -4,6 +4,18 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { PortfolioIntro } from "@/components/site/portfolio-intro";
 import "./globals.css";
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Shubham Shukla",
+  url: "https://shubham-shukla.dev",
+  jobTitle: "AI & ML Engineer and Full Stack Developer",
+  sameAs: [
+    "https://www.linkedin.com/in/shubham-shukla-65714231b/",
+    "https://github.com/gpshubham2805",
+  ],
+};
+
 export const metadata: Metadata = {
   title: {
     default: "Shubham Shukla | AI & ML Engineer & Full Stack Developer",
@@ -73,6 +85,12 @@ export default function RootLayout({
       }
     >
       <body className="min-h-full">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         <ThemeProvider>
           <PortfolioIntro>{children}</PortfolioIntro>
         </ThemeProvider>
