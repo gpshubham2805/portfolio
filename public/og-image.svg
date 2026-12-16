@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="og" x1="80" y1="80" x2="1120" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.4" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="64" fill="url(#og)"/>
+  <circle cx="180" cy="150" r="110" fill="#7DD3FC" fill-opacity="0.45"/>
+  <circle cx="1020" cy="120" r="130" fill="#C4B5FD" fill-opacity="0.45"/>
+  <rect x="100" y="110" width="1000" height="410" rx="44" fill="#FFFFFF" fill-opacity="0.8" stroke="rgba(255,255,255,0.8)" stroke-width="2"/>
+  <text x="150" y="230" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Shubham Shukla</text>
+  <text x="150" y="294" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500">AI Engineer | Full Stack Developer</text>
+  <rect x="150" y="340" width="390" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="150" y="376" width="470" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="150" y="412" width="320" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="780" y="188" width="220" height="220" rx="36" fill="#0F172A"/>
+  <path d="M848 250H932" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <path d="M860 290H920" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <path d="M868 330H912" stroke="white" stroke-width="12" stroke-linecap="round"/>
+</svg>
